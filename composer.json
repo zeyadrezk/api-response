@@ -2,8 +2,8 @@
     "name": "zeyadrezk/api-response",
     "description": "A package to standardize API response structures",
     "require": {
-      "php": "^8.2",
-      "illuminate/support": "^12.54",
+        "php": "^8.2",
+        "illuminate/support": "^12.54",
         "illuminate/http": "^12.54"
     },
     "require-dev": {
@@ -16,6 +16,14 @@
     "autoload": {
         "psr-4": {
             "Zeyadrezk\\ApiResponse\\": "src/"
+        },
+        "files": [
+            "helpers/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zeyadrezk\\ApiResponse\\Tests\\": "tests/"
         }
     },
     "authors": [
@@ -24,6 +32,13 @@
         }
     ],
     "minimum-stability": "stable",
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Zeyadrezk\\ApiResponse\\ApiResponseServiceProvider"
+            ]
+        }
+    },
     "scripts": {
         "test": "vendor/bin/pest",
         "format": "vendor/bin/pint",
