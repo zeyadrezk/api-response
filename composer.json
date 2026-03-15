@@ -1,0 +1,32 @@
+{
+    "name": "zeyadrezk/api-response",
+    "description": "A package to standardize API response structures",
+    "require": {
+      "php": "^8.2",
+      "illuminate/support": "^12.54",
+        "illuminate/http": "^12.54"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.4",
+        "orchestra/testbench": "^10.9",
+        "pestphp/pest-plugin-laravel": "^4.1",
+        "laravel/pint": "^1.29"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Zeyadrezk\\ApiResponse\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Zeyad Rezk"
+        }
+    ],
+    "minimum-stability": "stable",
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
